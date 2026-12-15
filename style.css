@@ -1,0 +1,71 @@
+@charset "UTF-8";
+
+img {
+  width: 50px;
+  object-fit: cover;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+:root[data-theme="color-a"] {
+    --color-main: #ffacaa;
+    --color-sub: gold;
+    --color-text: #000;
+}
+
+:root[data-theme="color-b"] {
+    --color-main:  #ffd27f;
+    --color-sub: lightgreen;
+    --color-text: #000;
+}
+
+:root[data-theme="color-c"] {
+    --color-main: #fbffaa;
+    --color-sub: blue;
+    --color-text: #fff;
+}
+
+:root[data-theme="color-d"] {
+    --color-main: #d0ffaa;
+    --color-sub: gold;
+    --color-text: #000;
+}
+
+:root[data-theme="color-e"] {
+    --color-main:  #bffffe;
+    --color-sub: lightgreen;
+    --color-text: #000;
+}
+
+:root[data-theme="color-f"] {
+    --color-main: #bfc6ff;
+    --color-sub: blue;
+    --color-text: #fff;
+}
+
+:root[data-theme="color-g"] {
+    --color-main: #f8d4ff;
+    --color-sub: gold;
+    --color-text: #000;
+}
+
+:root[data-theme="color-h"] {
+    --color-main:  #f8d4ff;
+    --color-sub: lightgreen;
+    --color-text: #000;
+}
+
+:root[data-theme="color-i"] {
+    --color-main: #cccccc;
+    --color-sub: blue;
+    --color-text: #fff;
+}
+
+body {
+    background-color: var(--color-main);
+    color: var(--color-text);
+}
+
+p {
+    background-color: var(--color-sub);
+}
